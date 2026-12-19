@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"RYR":"Ryanair","SCX":"Sun Country Airlines"},"types":{},"legs":{"KDFW":{"nm":770,"flights":[["SCX8604","SY 8604","SCX",0,"KDFW-KGCN",0,[],[[],[]]]]},"LEGE":{"nm":4926,"flights":[["RYR9168","FR 9168","RYR",0,"LEGE-KGCN",0,[],[[],[]]]]}}}

@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"AMF":"Ameriflight","ANE":"Air Nostrum"},"types":{},"legs":{"KPHX":{"nm":139,"flights":[["AMF2131","A8 2131","AMF",1,"KFHU-KPHX",0,[],[[],[]]],["ANE2132","YW 2132","ANE",0,"KPHX-KFHU",0,[],[[],[]]],["AMF2132","A8 2132","AMF",0,"KPHX-KFHU",0,[],[[],[]]]]}}}

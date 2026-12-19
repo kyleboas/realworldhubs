@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"AKT":"Canadian North"},"types":{"AT43":"ATR-42-300","AT45":"ATR-42-500"},"legs":{"CYZF":{"nm":105,"flights":[["AKT609","5T 609","AKT",1,"CYHY-CYZF",1797634271,[["AT45",1],["AT43",1]],[[],[]]],["AKT608","5T 608","AKT",0,"CYZF-CYHY",1797454445,[["AT43",2]],[[],[]]]]}}}

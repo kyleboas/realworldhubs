@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"NSE":"SATENA"},"types":{"DHC6":"DE HAVILLAND DHC-6 Twin Otter"},"legs":{"SKMD":{"nm":106,"flights":[["NSE8912","9R 8912","NSE",0,"SKMD-SKML",1797429892,[["DHC6",1]],[[],[]]],["NSE8913","9R 8913","NSE",1,"SKML-SKMD",0,[],[[],[]]],["NSE8926","9R 8926","NSE",0,"SKMD-SKML",0,[],[[],[]]]]}}}

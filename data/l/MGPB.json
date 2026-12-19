@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"TGU":"Transportes A\u00e9reos Guatemaltecos"},"types":{"AT75":"ATR-72-500"},"legs":{"MGGT":{"nm":132,"flights":[["TGU701","5U 701","TGU",1,"MGPB-MGGT",1797615481,[["AT75",2]],[[],[]]],["TGU702","5U 702","TGU",0,"MGGT-MGPB",1797608098,[["AT75",2]],[[],[]]]]}}}

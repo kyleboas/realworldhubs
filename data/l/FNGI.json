@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"DTA":"TAAG Angola Airlines"},"types":{},"legs":{"FNBJ":{"nm":497,"flights":[["DTA470","DT 470","DTA",0,"FNBJ-FNGI",0,[],[[],[]]]]},"FNLU":{"nm":512,"flights":[["DTA471","DT 471","DTA",1,"FNGI-FNLU",0,[],[[],[]]]]}}}

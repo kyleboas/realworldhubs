@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"TWY":"Solairus Aviation"},"types":{"BE30":"BEECH 300 Super King Air"},"legs":{"KRDD":{"nm":216,"flights":[["TWY371","","TWY",1,"KWVI-KRDD-KWVI",1797558574,[["BE30",2]],[[],[]]],["TWY371","","TWY",0,"KWVI-KRDD-KWVI",1797558574,[["BE30",2]],[[],[]]]]}}}

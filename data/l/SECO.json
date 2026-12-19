@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"LNE":"LAN Ecuador","RER":"Servicio A\u00e9reo Regional Regair"},"types":{},"legs":{"SEQM":{"nm":85,"flights":[["LNE1397","XL 1397","LNE",0,"SEQM-SECO",0,[],[[],[]]],["RER841","6G 841","RER",0,"SEQM-SECO",0,[],[[],[]]]]}}}

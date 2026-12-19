@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"AMF":"Ameriflight"},"types":{"BE99":"BEECH 99 Airliner"},"legs":{"KAST":{"nm":45,"flights":[["AMF1991","A8 1991","AMF",1,"KTMK-KAST-KPDX",1797642924,[["BE99",3]],[[],[]]]]},"KPDX":{"nm":52,"flights":[["AMF1992","A8 1992","AMF",0,"KPDX-KTMK",1797635425,[["BE99",3]],[[],[]]]]}}}

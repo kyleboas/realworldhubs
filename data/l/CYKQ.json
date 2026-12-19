@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"CRQ":"Air Creebec"},"types":{"DH8A":"DE HAVILLAND DHC-8-100 Dash 8"},"legs":{"CSU2":{"nm":140,"flights":[["CRQ270","","CRQ",0,"CSU2-CYKQ-CYVO",1797468375,[["DH8A",1]],[[],[]]]]},"CYVO":{"nm":209,"flights":[["CRQ270","","CRQ",1,"CSU2-CYKQ-CYVO",1797468375,[["DH8A",1]],[[],[]]]]}}}

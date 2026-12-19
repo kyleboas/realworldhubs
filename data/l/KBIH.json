@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"PCM":"Westair Industries"},"types":{"C208":"CESSNA 208 Caravan"},"legs":{"KIYK":{"nm":106,"flights":[["PCM7654","","PCM",1,"KBIH-KIYK-KONT",1797643535,[["C208",4]],[[],[]]]]},"KONT":{"nm":203,"flights":[["PCM8654","","PCM",0,"KONT-KBIH",1797609965,[["C208",4]],[[],[]]]]}}}

@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"CFS":"Empire Airlines"},"types":{},"legs":{"KCVO":{"nm":33,"flights":[["CFS7669","EM 7669","CFS",1,"KONP-KCVO-KPDX",0,[],[[],[]]]]},"KPDX":{"nm":87,"flights":[["CFS8669","EM 8669","CFS",0,"KPDX-KONP",0,[],[[],[]]]]}}}

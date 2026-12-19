@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"CJC":"Colgan Air"},"types":{},"legs":{"KBKW":{"nm":30,"flights":[["CJC4918","9L 4918","CJC",1,"KIAD-KBLF-KBKW-KIAD",0,[],[[],[]]]]},"KIAD":{"nm":203,"flights":[["CJC4918","9L 4918","CJC",0,"KIAD-KBLF-KBKW-KIAD",0,[],[[],[]]]]}}}

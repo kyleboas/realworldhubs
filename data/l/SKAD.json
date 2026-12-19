@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"NSE":"SATENA"},"types":{"B190":"BEECH 1900"},"legs":{"SKMD":{"nm":170,"flights":[["NSE8854","9R 8854","NSE",0,"SKMD-SKAD",1797617361,[["B190",1]],[[],[]]],["NSE8855","9R 8855","NSE",1,"SKAD-SKMD",0,[],[[],[]]]]}}}

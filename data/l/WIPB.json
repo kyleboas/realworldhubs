@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"BTK":"Batik Air"},"types":{"A320":"AIRBUS A-320"},"legs":{"WIII":{"nm":281,"flights":[["BTK6820","ID 6820","BTK",0,"WIII-WIPB",1797578819,[["A320",1]],[[],[]]],["BTK6821","ID 6821","BTK",1,"WIPB-WIII",0,[],[[],[]]],["BTK8820","ID 8820","BTK",0,"WIII-WIPB",0,[],[[],[]]]]}}}

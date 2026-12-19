@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"JTE":"National Jet Express"},"types":{"E190":"EMBRAER ERJ-190-100"},"legs":{"YPPH":{"nm":344,"flights":[["JTE943","WO 943","JTE",1,"YTHN-YPPH",1797379051,[["E190",1]],[[],[]]],["JTE944","WO 944","JTE",0,"YPPH-YTHN",0,[],[[],[]]]]}}}

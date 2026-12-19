@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"BRG":"Bering Air"},"types":{},"legs":{"PAOT":{"nm":112,"flights":[["BRG2621","8E 2621","BRG",1,"PAOT-PAFM-PAOT",0,[],[[],[]]],["BRG2621","8E 2621","BRG",0,"PAOT-PAFM-PAOT",0,[],[[],[]]]]}}}

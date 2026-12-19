@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"GLO":"Gol Transportes A\u00e9reos"},"types":{"B737":"BOEING 737-700"},"legs":{"SBSP":{"nm":313,"flights":[["GLO2109","G3 2109","GLO",1,"SNCP-SBSP",1797626822,[["B737",2]],[[],[]]],["GLO2108","G3 2108","GLO",0,"SBSP-SNCP",1797617239,[["B737",2]],[[],[]]]]}}}

@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"CNA":"Centavia"},"types":{"P208":"TECNAM P-2008"},"legs":{"GCTS":{"nm":59,"flights":[["CNA26","7N 26","CNA",0,"GCTS-GCLB",1797591054,[["P208",2]],[[],[]]]]}}}

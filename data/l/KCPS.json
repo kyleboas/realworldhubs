@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"ACA":"Air Canada","SCX":"Sun Country Airlines"},"types":{},"legs":{"KBNA":{"nm":222,"flights":[["ACA7039","AC 7039","ACA",0,"KBNA-KCPS",0,[],[[],[]]]]},"KMSN":{"nm":277,"flights":[["SCX8642","SY 8642","SCX",0,"KMSN-KCPS",0,[],[[],[]]]]}}}

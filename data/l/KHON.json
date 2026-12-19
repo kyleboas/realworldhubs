@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"CCQ":"Capital City Air Carriers"},"types":{"C208":"CESSNA 208 Caravan"},"legs":{"KFSD":{"nm":80,"flights":[["CCQ1581","","CCQ",1,"KPIR-KHON-KFSD",1797646992,[["C208",1]],[[],[]]]]},"KPIR":{"nm":88,"flights":[["CCQ1581","","CCQ",0,"KPIR-KHON-KFSD",1797646992,[["C208",1]],[[],[]]]]}}}

@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"EFY":"EasyFly"},"types":{},"legs":{"SKMD":{"nm":104,"flights":[["EFY6971","VE 6971","EFY",1,"SKNQ-SKMD",0,[],[[],[]]],["EFY6972","VE 6972","EFY",0,"SKMD-SKNQ",0,[],[[],[]]],["EFY6974","VE 6974","EFY",0,"SKMD-SKNQ",0,[],[[],[]]]]}}}

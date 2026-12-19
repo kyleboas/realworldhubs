@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"ABS":"Afrijet Business Service"},"types":{},"legs":{"FOOL":{"nm":146,"flights":[["ABS171","J7 171","ABS",1,"FOGO-FOOL",0,[],[[],[]]],["ABS170","J7 170","ABS",0,"FOOL-FOGO",0,[],[[],[]]]]}}}

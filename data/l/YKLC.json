@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"NWK":"Network Aviation"},"types":{"A319":"AIRBUS A-319"},"legs":{"YPPH":{"nm":1040,"flights":[["NWK2995","QF 2995","NWK",1,"YKLC-YPPH",1797417530,[["A319",1]],[[],[]]],["NWK2994","QF 2994","NWK",0,"YPPH-YKLC",1797372694,[["A319",1]],[[],[]]]]}}}

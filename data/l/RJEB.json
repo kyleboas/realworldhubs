@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"ANA":"All Nippon Airways"},"types":{"B738":"BOEING 737-800"},"legs":{"RJTT":{"nm":551,"flights":[["ANA376","NH 376","ANA",1,"RJEB-RJTT",1797657906,[["B738",4]],[[],[]]],["ANA375","NH 375","ANA",0,"RJTT-RJEB",1797647543,[["B738",4]],[[],[]]],["ANA846","NH 846","ANA",1,"RJEB-RJTT",0,[],[[],[]]]]}}}

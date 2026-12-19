@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"NRL":"Nolinor Aviation","SUT":"Sistemas Aeronauuticos 2000"},"types":{"B732":"BOEING 737-200"},"legs":{"CYEG":{"nm":680,"flights":[["NRL117","","NRL",1,"CDK2-CYEG",1797621539,[["B732",1]],[[],[]]],["SUT8641","","SUT",0,"CYEG-CDK2",0,[],[[],[]]]]}}}

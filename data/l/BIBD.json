@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"FNA":"Norlandair"},"types":{"BE20":"BEECH 200 Super King Air"},"legs":{"BIRK":{"nm":100,"flights":[["FNA571","","FNA",1,"BIBD-BIRK",1797507143,[["BE20",1]],[[],[]]],["FNA570","","FNA",0,"BIRK-BIBD",0,[],[[],[]]]]}}}

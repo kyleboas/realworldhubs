@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"NOK":"Nok Air"},"types":{},"legs":{"VTBD":{"nm":255,"flights":[["NOK8003","DD 8003","NOK",1,"VTCP-VTBD",0,[],[[],[]]],["NOK8005","DD 8005","NOK",1,"VTCP-VTBD",0,[],[[],[]]],["NOK8004","DD 8004","NOK",0,"VTBD-VTCP",0,[],[[],[]]]]}}}

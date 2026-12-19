@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"BHA":"Buddha Air"},"types":{},"legs":{"VNKT":{"nm":102,"flights":[["BHA172","U4 172","BHA",1,"VNRB-VNKT",0,[],[[],[]]],["BHA171","U4 171","BHA",0,"VNKT-VNRB",0,[],[[],[]]]]}}}

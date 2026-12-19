@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"SNC":"Air Cargo Carriers"},"types":{},"legs":{"KDEC":{"nm":62,"flights":[["SNC1612","2Q 1612","SNC",0,"KSDF-KDEC-KDNV",0,[],[[],[]]]]},"KSDF":{"nm":149,"flights":[["SNC1611","2Q 1611","SNC",1,"KDNV-KSDF",0,[],[[],[]]]]}}}

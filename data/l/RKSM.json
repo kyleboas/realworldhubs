@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"KAL":"Korean Air","RYR":"Ryanair"},"types":{},"legs":{"EPMO":{"nm":4192,"flights":[["RYR231Z","FR 231Z","RYR",0,"EPMO-RKSM",0,[],[[],[]]]]},"ZSPD":{"nm":461,"flights":[["KAL7465","KE 7465","KAL",0,"ZSPD-RKSM",0,[],[[],[]]]]}}}

@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"ASP":"Airsprint"},"types":{"C25B":"CESSNA 525B Citation CJ3"},"legs":{"CYAZ":{"nm":121,"flights":[["ASP567","","ASP",0,"CYAZ-CYPK",1797692124,[["C25B",5]],[[],[]]]]}}}

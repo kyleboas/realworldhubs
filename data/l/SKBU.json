@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"NSE":"SATENA"},"types":{},"legs":{"SKBO":{"nm":178,"flights":[["NSE8726","9R 8726","NSE",1,"SKBU-SKBO",0,[],[[],[]]],["NSE8725","9R 8725","NSE",0,"SKBO-SKBU",0,[],[[],[]]]]}}}

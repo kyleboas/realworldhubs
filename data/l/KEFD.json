@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"LBQ":"Quest Diagnostics"},"types":{"PC12":"PILATUS PC-12"},"legs":{"KDAL":{"nm":213,"flights":[["LBQ640","","LBQ",1,"KDAL-KJAN-KMSY-KEFD-KDAL",1797664293,[["PC12",4]],[[],[]]]]},"KMSY":{"nm":256,"flights":[["LBQ640","","LBQ",0,"KDAL-KJAN-KMSY-KEFD-KDAL",1797664293,[["PC12",4]],[[],[]]]]}}}

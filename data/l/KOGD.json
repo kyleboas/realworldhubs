@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"MXY":"Breeze Airways"},"types":{"BCS3":"AIRBUS A220-300"},"legs":{"KSNA":{"nm":531,"flights":[["MXY1377","MX 1377","MXY",1,"KOGD-KSNA",1797541953,[["BCS3",1]],[[],[]]],["MXY614","MX 614","MXY",0,"KSNA-KOGD",1797532954,[["BCS3",1]],[[],[]]],["MXY615","MX 615","MXY",1,"KOGD-KSNA",0,[],[[],[]]]]}}}

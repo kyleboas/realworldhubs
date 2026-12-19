@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"AMF":"Ameriflight"},"types":{},"legs":{"KOMA":{"nm":80,"flights":[["AMF1686","A8 1686","AMF",0,"KOMA-KOFK-KONL",0,[],[[],[]]]]},"KONL":{"nm":63,"flights":[["AMF1686","A8 1686","AMF",1,"KOMA-KOFK-KONL",0,[],[[],[]]]]}}}

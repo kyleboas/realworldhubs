@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"CON":"Continental Oil"},"types":{"DH8D":"DE HAVILLAND DHC-8-400 Dash 8"},"legs":{"PANC":{"nm":543,"flights":[["CON132","","CON",1,"PAQT-PANC",1797623048,[["DH8D",4]],[[],[]]],["CON131","","CON",0,"PANC-PAQT",1797612150,[["DH8D",4]],[[],[]]]]}}}

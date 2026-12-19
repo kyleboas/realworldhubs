@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"SDG":"Star Air","VIR":"Virgin Atlantic"},"types":{"E75L":"EMBRAER ERJ-170-200 (long wing)"},"legs":{"EGPH":{"nm":3598,"flights":[["VIR224","VS 224","VIR",1,"MYGM-EGPH",0,[],[[],[]]]]},"VOBL":{"nm":8038,"flights":[["SDG118","OG 118","SDG",1,"MYGM-VOBL",1797606266,[["E75L",2]],[[],[]]]]}}}

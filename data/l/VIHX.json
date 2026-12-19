@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"AIC":"Air India"},"types":{"A20N":"AIRBUS A-320neo","A320":"AIRBUS A-320"},"legs":{"VIDP":{"nm":152,"flights":[["AIC8WJ","AI 8WJ","AIC",1,"VIHX-VIDP",1797493637,[["A20N",1],["A320",1]],[[],[]]],["AIC4LU","AI 4LU","AIC",0,"VIDP-VIHX",1797569642,[["A20N",2]],[[],[]]]]}}}

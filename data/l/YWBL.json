@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{},"types":{"SW4":"SWEARINGEN Metro"},"legs":{"YKSC":{"nm":282,"flights":[["SH423","","SH",0,"YKSC-YWBL",1797552270,[["SW4",1]],[[],[]]]]},"YMEN":{"nm":121,"flights":[["SH832","","SH",0,"YMEN-YWBL",1797630888,[["SW4",3]],[[],[]]]]}}}

@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"TAM":"TAM Brazilian Airlines"},"types":{"A320":"AIRBUS A-320"},"legs":{"SBFZ":{"nm":199,"flights":[["TAM3559","JJ 3559","TAM",1,"SBPB-SBFZ",1797519447,[["A320",1]],[[],[]]],["TAM3558","JJ 3558","TAM",0,"SBFZ-SBPB",1797512204,[["A320",1]],[[],[]]]]}}}

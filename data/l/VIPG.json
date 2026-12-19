@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"LLR":"Alliance Air"},"types":{"AT76":"ATR-72-600"},"legs":{"VIDP":{"nm":176,"flights":[["LLR874","9I 874","LLR",1,"VIPG-VIDP",1797678004,[["AT76",2]],[[],[]]]]}}}

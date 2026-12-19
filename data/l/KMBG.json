@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"AIP":"Alpine Air Express"},"types":{"B190":"BEECH 1900"},"legs":{"KABR":{"nm":84,"flights":[["AIP1577","5A 1577","AIP",1,"KMBG-KABR-KFSD",1797558585,[["B190",2]],[[],[]]],["AIP1578","5A 1578","AIP",0,"KFSD-KABR-KMBG",1797598198,[["B190",2]],[[],[]]]]}}}

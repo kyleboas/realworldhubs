@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"AMF":"Ameriflight"},"types":{"BE99":"BEECH 99 Airliner"},"legs":{"KMHT":{"nm":84,"flights":[["AMF1531","A8 1531","AMF",1,"KLEW-KMHT",1797553809,[["BE99",2]],[[],[]]],["AMF1532","A8 1532","AMF",0,"KMHT-KLEW",1797597565,[["BE99",3]],[[],[]]]]}}}

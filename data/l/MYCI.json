@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"BHS":"Bahamasair"},"types":{},"legs":{"MYAP":{"nm":22,"flights":[["BHS402","UP 402","BHS",1,"MYNN-MYCI-MYAP-MYNN",0,[],[[],[]]]]},"MYNN":{"nm":227,"flights":[["BHS402","UP 402","BHS",0,"MYNN-MYCI-MYAP-MYNN",0,[],[[],[]]]]}}}

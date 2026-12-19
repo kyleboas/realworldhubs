@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"AFW":"Africa World Airlines"},"types":{},"legs":{"DGAA":{"nm":105,"flights":[["AFW135","AW 135","AFW",1,"DGTK-DGAA",0,[],[[],[]]],["AFW132","AW 132","AFW",0,"DGAA-DGTK",0,[],[[],[]]]]}}}

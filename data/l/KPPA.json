@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"AMF":"Ameriflight"},"types":{},"legs":{"KLBB":{"nm":124,"flights":[["AMF1722","A8 1722","AMF",0,"KLBB-KPPA",0,[],[[],[]]],["AMF1792","A8 1792","AMF",0,"KLBB-KPPA",0,[],[[],[]]]]}}}

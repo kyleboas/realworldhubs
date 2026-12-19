@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"RER":"Servicio A\u00e9reo Regional Regair"},"types":{},"legs":{"SEQM":{"nm":101,"flights":[["RER810","6G 810","RER",1,"SETN-SEQM",0,[],[[],[]]],["RER811","6G 811","RER",0,"SEQM-SETN",0,[],[[],[]]]]}}}

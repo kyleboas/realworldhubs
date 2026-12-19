@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"ANO":"Airnorth"},"types":{"E120":"EMBRAER EMB-120 Brasilia"},"legs":{"YPDN":{"nm":198,"flights":[["ANO212","TL 212","ANO",0,"YPDN-YMGD",1797375548,[["E120",1]],[[],[]]],["ANO213","TL 213","ANO",1,"YMGD-YPDN",0,[],[[],[]]]]}}}

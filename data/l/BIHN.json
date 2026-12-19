@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"ICE":"Icelandair"},"types":{"DH8B":"DE HAVILLAND DHC-8-200 Dash 8"},"legs":{"BIRK":{"nm":175,"flights":[["ICE7H","FI 7H","ICE",1,"BIHN-BIRK",1797621889,[["DH8B",1]],[[],[]]],["ICE76","FI 76","ICE",0,"BIRK-BIHN",1797614619,[["DH8B",1]],[[],[]]]]}}}

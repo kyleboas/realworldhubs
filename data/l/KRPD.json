@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"BMJ":"Bemidji Airlines"},"types":{"BE65":"BEECH 65 Queen Air"},"legs":{"KMSP":{"nm":69,"flights":[["BMJ47","CH 47","BMJ",1,"KRPD-KMSP",1797645554,[["BE65",4]],[[],[]]],["BMJ48","CH 48","BMJ",0,"KMSP-KRPD",1797688462,[["BE65",4]],[[],[]]]]}}}

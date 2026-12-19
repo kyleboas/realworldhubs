@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"VTM":"Aeronaves TSM"},"types":{"MD83":"MCDONNELL-DOUGLAS MD-83"},"legs":{"KLRD":{"nm":790,"flights":[["VTM289","","VTM",0,"MMIO-MMSP-KLRD-KANB-MMIO",1797594779,[["MD83",4]],[[],[]]]]},"MMIO":{"nm":922,"flights":[["VTM289","","VTM",1,"MMIO-MMSP-KLRD-KANB-MMIO",1797594779,[["MD83",4]],[[],[]]]]}}}

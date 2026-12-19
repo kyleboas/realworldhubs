@@ -1,0 +1,1 @@
+{"fields":["cs","flight","airline","out","route","seen","types","park"],"airlines":{"BVN":"Baron Aviation Services"},"types":{"C208":"CESSNA 208 Caravan"},"legs":{"KOMA":{"nm":224,"flights":[["BVN8576","","BVN",0,"KOMA-KMCK",1797607918,[["C208",4]],[[],[]]]]}}}
